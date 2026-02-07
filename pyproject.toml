@@ -1,5 +1,5 @@
 [project]
-name = "notion-mcp"
+name = "iflow-mcp_badhansen-notion-mcp"
 version = "1.0.0"
 description = "A simple Model Context Protocol (MCP) server that integrates with Notion's API to manage my personal todo list."
 readme = "README.md"
@@ -9,3 +9,6 @@ dependencies = [
     "mcp[cli]>=1.2.1",
     "python-dotenv>=1.0.1",
 ]
+
+[project.scripts]
+notion-mcp = "server:main"
